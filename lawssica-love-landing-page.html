@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Lawssica — Now & Forever</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#090909;--panel:#141311;--gold:#e8c88e;--gold2:#f7e6c4;--muted:#b8aa96;--white:#fffaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#e8c88e 0.7px,transparent .7px);background-size:28px 28px;z-index:-1}
+a{color:inherit}.gold{color:var(--gold)}.serif{font-family:'Playfair Display',serif}.wrap{width:min(1080px,90%);margin:auto}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.68rem;font-weight:700}.btn{border:1px solid #d9b979;background:linear-gradient(135deg,#f2d8a8,#b88d4c);color:#17120b;padding:14px 23px;border-radius:999px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:.25s;box-shadow:0 8px 30px #c49b4a22}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #c49b4a44}.btn.ghost{background:transparent;color:var(--gold);box-shadow:none}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:90px 20px 70px;overflow:hidden}.orb{position:absolute;width:440px;height:440px;border-radius:50%;background:#c99a4a12;filter:blur(70px);animation:pulse 5s infinite alternate}.hero-content{position:relative;z-index:1;max-width:850px}.monogram{width:86px;height:86px;border:1px solid #d8b875;border-radius:50%;display:grid;place-items:center;margin:0 auto 28px;color:var(--gold);font-family:'Playfair Display';font-size:2rem;box-shadow:0 0 45px #c99a4a20}.hero h1{font:600 clamp(3.2rem,10vw,7.4rem)/.98 'Playfair Display';margin:20px 0 15px;letter-spacing:-.05em}.hero h1 span{font-style:italic;color:var(--gold)}.hero p{color:#d1c5b5;font-size:clamp(1rem,2vw,1.2rem);line-height:1.8;max-width:610px;margin:20px auto 30px}.scroll{position:absolute;bottom:25px;color:#9d907e;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase}.scroll:after{content:"";display:block;width:1px;height:34px;background:var(--gold);margin:12px auto 0;animation:drop 1.5s infinite}
+section{padding:100px 0;position:relative}.center{text-align:center}.section-title{font:600 clamp(2.3rem,6vw,4.2rem)/1.1 'Playfair Display';margin:14px 0 20px}.lead{color:#c7bba9;line-height:1.9;max-width:680px;margin:0 auto}.letter{background:linear-gradient(145deg,#171512,#100f0d);border:1px solid #d4b47738;border-radius:24px;padding:clamp(28px,6vw,62px);max-width:800px;margin:40px auto 0;position:relative;box-shadow:0 25px 80px #0008}.letter:before{content:"“";position:absolute;top:-28px;left:25px;font:7rem 'Playfair Display';color:#d9b87533}.letter p{font:clamp(1.08rem,2.3vw,1.35rem)/2 'Playfair Display';color:#eee3d2}.signature{font:italic 1.4rem 'Playfair Display';color:var(--gold);margin-top:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}.promise{background:#141311;border:1px solid #d4b47728;padding:28px 24px;border-radius:20px;min-height:190px;transition:.3s}.promise:hover{transform:translateY(-7px);border-color:#d4b47788}.promise .ico{font-size:1.7rem}.promise h3{font:600 1.35rem 'Playfair Display';color:var(--gold2);margin:15px 0 8px}.promise p{color:#bfb3a2;line-height:1.7;font-size:.92rem}
+.timeline{max-width:720px;margin:45px auto 0;border-left:1px solid #b9904d66;padding-left:28px;text-align:left}.moment{position:relative;padding:0 0 34px 10px}.moment:before{content:"";position:absolute;left:-34px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 16px #e8c88e}.moment h3{font:1.3rem 'Playfair Display';color:var(--gold2);margin:0 0 8px}.moment p{color:#bfb3a2;line-height:1.7;margin:0}
+.music-card{max-width:720px;margin:40px auto 0;padding:28px;border:1px solid #d4b47744;border-radius:22px;background:linear-gradient(145deg,#191611,#100f0d);display:flex;align-items:center;gap:22px;text-align:left}.vinyl{width:82px;height:82px;flex:0 0 82px;border-radius:50%;background:repeating-radial-gradient(circle,#171717 0 4px,#292621 5px 6px);display:grid;place-items:center;animation:spin 9s linear infinite paused}.vinyl:after{content:"♥";color:#17120b;background:var(--gold);width:25px;height:25px;border-radius:50%;display:grid;place-items:center;font-size:.8rem}.music-card h3{font:1.35rem 'Playfair Display';margin:0 0 5px}.music-card p{color:#bfb3a2;margin:0 0 14px;font-size:.9rem}.music-actions{display:flex;gap:10px;flex-wrap:wrap}.music-actions .btn{padding:10px 15px;font-size:.82rem}.player{display:none;max-width:720px;margin:14px auto 0;border-radius:16px;overflow:hidden;border:1px solid #d4b47744;aspect-ratio:16/9}.player iframe{width:100%;height:100%;border:0}
+.final{background:radial-gradient(ellipse at center,#332615 0%,#100e0b 45%,#090909 78%);text-align:center;padding:120px 20px}.final h2{font:600 clamp(3rem,9vw,6.5rem)/1 'Playfair Display';margin:20px 0}.final p{color:#d4c7b5;line-height:1.9;max-width:600px;margin:0 auto 30px}.footer{padding:28px;text-align:center;color:#8e8374;font-size:.75rem;letter-spacing:.08em}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:translateY(0)}.heart{position:fixed;bottom:-30px;z-index:10;pointer-events:none;color:#e8c88e;animation:floatUp 5s linear forwards;text-shadow:0 0 14px #e8c88e66}
+.modal{position:fixed;inset:0;background:#000c;display:none;place-items:center;z-index:30;padding:20px}.modal.open{display:grid}.modal-box{max-width:500px;width:100%;padding:38px 28px;border-radius:24px;text-align:center;background:linear-gradient(145deg,#211b12,#100f0d);border:1px solid #d4b47788;box-shadow:0 20px 90px #000}.modal-box h3{font:2rem 'Playfair Display';color:var(--gold);margin:0 0 14px}.modal-box p{color:#e2d5c3;line-height:1.8}.close{margin-top:12px}
+@keyframes pulse{to{transform:scale(1.25);opacity:.6}}@keyframes drop{0%,100%{transform:scaleY(.6);transform-origin:top}50%{transform:scaleY(1.1);transform-origin:top}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:700px){section{padding:75px 0}.grid{grid-template-columns:1fr}.music-card{align-items:flex-start;padding:22px}.vinyl{width:64px;height:64px;flex-basis:64px}.letter p{line-height:1.8}.hero{min-height:94svh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+
+.gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at center,#382817 0%,#100e0b 48%,#070707 100%);transition:opacity .8s ease,visibility .8s ease}
+.gate.unlocked{opacity:0;visibility:hidden;pointer-events:none}
+.gate-box{width:min(460px,100%);text-align:center;padding:38px 26px;border:1px solid #d4b47766;border-radius:26px;background:#100f0deF;box-shadow:0 25px 100px #000b}
+.gate-mark{width:76px;height:76px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;color:var(--gold);font:2rem 'Playfair Display';box-shadow:0 0 40px #c99a4a22}
+.gate-box h1{font:600 clamp(2.4rem,9vw,3.5rem) 'Playfair Display';margin:12px 0;color:var(--gold2)}
+.gate-box p{color:#c7bba9;line-height:1.7}
+.gate-input{width:100%;margin:16px 0 12px;padding:15px 18px;border-radius:999px;border:1px solid #d4b47766;background:#080807;color:#fffaf2;text-align:center;letter-spacing:.18em;font:600 1rem 'DM Sans';outline:none}
+.gate-input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #e8c88e20}
+.gate-error{min-height:22px;color:#e9a6a0;font-size:.82rem}
+.gate-hint{font-size:.72rem!important;color:#8e8374!important;letter-spacing:.1em}
+
+</style>
+</head>
+<body>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+ <div class="gate-box">
+  <div class="gate-mark">L<span style="font-size:.7em">♡</span>J</div>
+  <div class="eyebrow">A little secret between two hearts</div>
+  <h1 id="gateTitle">Hello, Jessica.</h1>
+  <p>Some doors open with a name. This one opens with the name of <em>our union</em>.</p>
+  <form id="gateForm">
+   <input class="gate-input" id="gatePassword" type="password" placeholder="Enter our union name" autocomplete="off" aria-label="Our union name" required>
+   <button class="btn" type="submit" style="width:100%">Unlock your surprise ♡</button>
+  </form>
+  <div class="gate-error" id="gateError" aria-live="polite"></div>
+  <p class="gate-hint">A name made from us. A story made for you.</p>
+ </div>
+</div>
+
+<header class="hero">
+  <div class="orb"></div>
+  <div class="hero-content">
+    <div class="monogram">L<span style="font-size:.7em">♡</span>J</div>
+    <div class="eyebrow">A little universe made for Jessica</div>
+    <h1>Law<span>ssica</span></h1>
+    <p>Two hearts. One beautiful decision. A new year, a redefined purpose, and a love story we are still writing.</p>
+    <a class="btn" href="#letter">Open your surprise <span>♡</span></a>
+  </div>
+  <div class="scroll">Scroll into our story</div>
+</header>
+
+<section id="letter">
+ <div class="wrap center reveal">
+  <div class="eyebrow">01 — A note from your person</div>
+  <h2 class="section-title">To my Jejem, <em class="gold">my Obim.</em></h2>
+  <p class="lead">If I could put everything I feel into one page, it would still not be enough. But let me try.</p>
+  <article class="letter">
+   <p>My Jessica, as this new year begins, I want you to know something: I am not here for a passing chapter. I want to keep choosing you, learning you, growing with you, and building something beautiful with you.</p>
+   <p>We have dreams ahead of us, lessons to learn, prayers to pray, and a future to prepare for. I cannot promise that every day will be perfect, but I can promise to keep showing up with a willing heart — with patience, honesty, tenderness, and purpose.</p>
+   <p>May this be the year we become better, not just as a couple, but as two people whose lives are being shaped by God. May our love have direction. May our friendship stay strong. May peace always find a home between us.</p>
+   <p><strong>It is now, and I pray it will be forever. Nothing gets to define our story except the purpose we keep choosing.</strong></p>
+   <div class="signature">Yours, with intention — Daddy ♡</div>
+  </article>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center reveal">
+  <div class="eyebrow">02 — What I am choosing</div>
+  <h2 class="section-title">Not just words. <span class="gold">A direction.</span></h2>
+  <p class="lead">Redefined Purpose is more than a theme. It is a decision to love with maturity, build with intention, and keep God at the centre.</p>
+  <div class="grid">
+   <div class="promise"><div class="ico">🤍</div><h3>To keep choosing you</h3><p>In the easy moments and the difficult ones. I want us to face life as teammates, never as enemies.</p></div>
+   <div class="promise"><div class="ico">🌱</div><h3>To keep growing</h3><p>More understanding. More patience. Better communication. A love that becomes wiser with time.</p></div>
+   <div class="promise"><div class="ico">✝️</div><h3>To keep God first</h3><p>May our plans be guided by grace, our hearts shaped by love, and our future anchored in purpose.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center reveal">
+  <div class="eyebrow">03 — The story continues</div>
+  <h2 class="section-title">Our next chapters.</h2>
+  <p class="lead">We do not need to have every detail figured out today. We just need to keep moving in the right direction, together.</p>
+  <div class="timeline">
+   <div class="moment"><h3>More beautiful memories</h3><p>More laughter, thoughtful surprises, long conversations, forehead kisses, and little moments that become our favourites.</p></div>
+   <div class="moment"><h3>A stronger friendship</h3><p>Listening before assuming. Understanding before reacting. Protecting the friendship that makes our love special.</p></div>
+   <div class="moment"><h3>Purpose in every season</h3><p>Growing individually, supporting each other's dreams, and building a future with faith and intentionality.</p></div>
+   <div class="moment"><h3>Now & forever</h3><p>Not a perfect story. A real one — written with love, grace, effort, and God leading the way.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="soundtrack">
+ <div class="wrap center reveal">
+  <div class="eyebrow">04 — Press play, my love</div>
+  <h2 class="section-title">A song for <span class="gold">our story.</span></h2>
+  <p class="lead">Some feelings sound better with a melody. I saved this one for you. Tap play and let it be the soundtrack to this little moment.</p>
+  <div class="music-card">
+   <div class="vinyl" id="vinyl"></div>
+   <div style="flex:1">
+    <h3>Like My Father</h3><p>Jax · The song that reminds me of the kind of love I want to keep learning to give.</p>
+    <div class="music-actions">
+     <button class="btn" id="playSong">▶ Play our song</button>
+     <a class="btn ghost" href="https://www.youtube.com/watch?v=GCWl50HQZIM" target="_blank" rel="noopener">Open on YouTube ↗</a>
+    </div>
+   </div>
+  </div>
+  <div class="player" id="player"><iframe id="songFrame" title="Like My Father by Jax" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <p style="font-size:.78rem;color:#8f8373;margin-top:18px">The song starts when you press play — your browser may ask you to allow playback.</p>
+ </div>
+</section>
+
+<section class="final">
+ <div class="reveal">
+  <div class="eyebrow">One last thing, Jejem</div>
+  <h2>It's <span class="gold">you.</span><br>It's us.</h2>
+  <p>Happy New Year, my love. Welcome to a new chapter of Lawssica — a chapter of redefined purpose, deeper friendship, intentional love, and beautiful possibilities. I am grateful that our paths crossed, and I look forward to all the good we can build.</p>
+  <button class="btn" id="surprise">Tap for one more surprise ♡</button>
+  <p style="font:italic 1.15rem 'Playfair Display';color:var(--gold);margin-top:28px">“I love you, but God loves you more.”</p>
+  <p style="font-size:.85rem;margin-top:8px">Ecclesiastes 4:9–10 — Two are better than one.</p>
+ </div>
+</section>
+<footer class="footer">MADE WITH LOVE · LAWSSICA · 2027</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-box">
+  <div style="font-size:2rem;margin-bottom:12px">💌</div>
+  <h3 id="modalTitle">A promise, my love.</h3>
+  <p>When the year gets busy, when life gets loud, and when the road asks more of us, I hope we remember this: we are on the same side. I will keep learning how to love you well. One day, one prayer, one choice at a time.</p>
+  <p style="color:#e8c88e;font-family:'Playfair Display';font-style:italic">Now, always, and with purpose. ♡</p>
+  <button class="btn close" id="closeModal">Keep this in your heart</button>
+ </div>
+</div>
+<script>
+
+const gate = document.getElementById('gate');
+const gateForm = document.getElementById('gateForm');
+const gatePassword = document.getElementById('gatePassword');
+const gateError = document.getElementById('gateError');
+gateForm.addEventListener('submit', event => {
+ event.preventDefault();
+ const answer = gatePassword.value.trim().toLocaleLowerCase().replace(/\\s+/g,'');
+ if(answer === 'lawssica'){
+  gate.classList.add('unlocked');
+  document.body.style.overflow = '';
+  heartBurst(28);
+  setTimeout(()=>gate.remove(),900);
+ } else {
+  gateError.textContent = 'That is not our union name. Try again, my love. ♡';
+  gatePassword.value = '';
+  gatePassword.focus();
+ }
+});
+document.body.style.overflow = 'hidden';
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); observer.unobserve(entry.target); }});
+},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+function heartBurst(amount=12){
+ for(let i=0;i<amount;i++){
+  const h=document.createElement('span'); h.className='heart'; h.textContent=['♥','♡','✦'][Math.floor(Math.random()*3)];
+  h.style.left=Math.random()*100+'vw'; h.style.fontSize=(12+Math.random()*22)+'px';
+  h.style.animationDuration=(3.5+Math.random()*3)+'s'; h.style.opacity=.45+Math.random()*.5;
+  document.body.appendChild(h); setTimeout(()=>h.remove(),7000);
+ }
+}
+setInterval(()=>{if(Math.random()>.35)heartBurst(1)},1700);
+document.getElementById('playSong').addEventListener('click',()=>{
+ const player=document.getElementById('player'), frame=document.getElementById('songFrame'), vinyl=document.getElementById('vinyl');
+ if(!frame.src) frame.src='https://www.youtube-nocookie.com/embed/GCWl50HQZIM?autoplay=1&rel=0';
+ player.style.display='block'; vinyl.style.animationPlayState='running';
+ player.scrollIntoView({behavior:'smooth',block:'center'});
+ document.getElementById('playSong').textContent='♪ Song is ready below';
+});
+const modal=document.getElementById('modal');
+document.getElementById('surprise').addEventListener('click',()=>{modal.classList.add('open');heartBurst(32)});
+document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('open'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>heartBurst(4)));
+</script>
+</body>
+</html>
